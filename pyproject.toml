@@ -1,0 +1,16 @@
+[project]
+name = "sasetl"
+version = "0.1.0"
+description = "A pandas-based utility package for reading and transforming SAS files"
+authors = [
+    {name = "Robert Steve"}
+]
+dependencies = [
+    "pandas>=2.0",
+    "pyreadstat>=1.2"
+]
+requires-python = ">=3.9"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"

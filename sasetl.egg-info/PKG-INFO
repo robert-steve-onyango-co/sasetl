@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: sasetl
+Version: 0.1.0
+Summary: A pandas-based utility package for reading and transforming SAS files
+Author: Robert Steve
+Requires-Python: >=3.9
+License-File: LICENSE
+Requires-Dist: pandas>=2.0
+Requires-Dist: pyreadstat>=1.2
+Dynamic: license-file
